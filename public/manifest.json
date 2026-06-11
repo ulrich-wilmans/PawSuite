@@ -1,0 +1,13 @@
+{
+  "name": "PawSuite — Pet Services Management",
+  "short_name": "PawSuite",
+  "description": "Professional pet services management: CRM, scheduling, invoicing, and analytics.",
+  "start_url": "/pawsuite/",
+  "scope": "/pawsuite/",
+  "display": "standalone",
+  "background_color": "#F7F8FA",
+  "theme_color": "#1A3557",
+  "icons": [
+    { "src": "favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}
